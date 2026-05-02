@@ -1,5 +1,4 @@
-# 💫 About Me:
-i'm currently working on blooming well project that helps to connect doctors,medical counselor to patient 
+
 
 
 ## 🌐 Socials:
